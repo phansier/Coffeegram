@@ -1,6 +1,6 @@
 plugins {
     id("convention.detekt")
-    id("com.autonomousapps.dependency-analysis") version "3.20.0"
+    id("com.autonomousapps.dependency-analysis") version "3.21.0"
 }
 
 buildscript {
